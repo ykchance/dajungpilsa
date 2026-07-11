@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Natural, calming palette */
+    --background: 40 30% 96%;
+    --foreground: 30 15% 20%;
+
+    --card: 40 25% 94%;
+    --card-foreground: 30 15% 20%;
+
+    --popover: 40 30% 96%;
+    --popover-foreground: 30 15% 20%;
+
+    /* Soft brown - like aged paper */
+    --primary: 30 25% 35%;
+    --primary-foreground: 40 30% 96%;
+
+    /* Lighter warm tone */
+    --secondary: 35 20% 88%;
+    --secondary-foreground: 30 20% 30%;
+
+    --muted: 35 15% 90%;
+    --muted-foreground: 30 10% 45%;
+
+    /* Muted sage green */
+    --accent: 120 15% 45%;
+    --accent-foreground: 40 30% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 30 25% 35%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gold: 42 50% 55%;
+    --gold-soft: 42 40% 75%;
+    --green-leaf: 120 20% 40%;
+    --green-soft: 120 15% 75%;
+    --brown-warm: 30 30% 25%;
+    --brown-light: 30 20% 70%;
+    --ivory: 40 35% 97%;
+    --paper: 38 30% 92%;
+
+    /* Sidebar */
+    --sidebar-background: 40 30% 96%;
+    --sidebar-foreground: 30 15% 20%;
+    --sidebar-primary: 30 25% 35%;
+    --sidebar-primary-foreground: 40 30% 96%;
+    --sidebar-accent: 35 20% 88%;
+    --sidebar-accent-foreground: 30 20% 30%;
+    --sidebar-border: 35 20% 85%;
+    --sidebar-ring: 30 25% 35%;
+  }
+
+  .dark {
+    --background: 30 15% 10%;
+    --foreground: 40 20% 90%;
+
+    --card: 30 15% 12%;
+    --card-foreground: 40 20% 90%;
+
+    --popover: 30 15% 10%;
+    --popover-foreground: 40 20% 90%;
+
+    --primary: 40 25% 80%;
+    --primary-foreground: 30 15% 10%;
+
+    --secondary: 30 15% 18%;
+    --secondary-foreground: 40 20% 85%;
+
+    --muted: 30 15% 18%;
+    --muted-foreground: 35 10% 60%;
+
+    --accent: 120 15% 50%;
+    --accent-foreground: 30 15% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 15% 20%;
+    --input: 30 15% 20%;
+    --ring: 40 25% 70%;
+
+    --sidebar-background: 30 15% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 40 25% 80%;
+    --sidebar-primary-foreground: 30 15% 10%;
+    --sidebar-accent: 30 15% 18%;
+    --sidebar-accent-foreground: 40 20% 85%;
+    --sidebar-border: 30 15% 20%;
+    --sidebar-ring: 40 25% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "kern" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .quote-block {
+    @apply relative pl-6 py-4 my-6 border-l-2 border-accent/40 bg-paper/50 italic;
+  }
+
+  .section-divider {
+    @apply w-16 h-px bg-brown-light mx-auto my-12;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .bg-paper {
+    background-color: hsl(var(--paper));
+  }
+
+  .bg-ivory {
+    background-color: hsl(var(--ivory));
+  }
+
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  .text-green-leaf {
+    color: hsl(var(--green-leaf));
+  }
+
+  .border-brown-light {
+    border-color: hsl(var(--brown-light));
+  }
+
+  .bg-brown-light {
+    background-color: hsl(var(--brown-light));
+  }
+
+  .bg-green-soft {
+    background-color: hsl(var(--green-soft));
+  }
+}
